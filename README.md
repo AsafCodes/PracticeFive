@@ -1,9 +1,11 @@
 # Smart Campus Parking - Exercise 6 Submission
 
 ## Team Details
-* **Student 1:** [Full Name] | [ID]
-* **Student 2:** [Full Name] | [ID]
+* **Student 1:** Yair Zaidsher | 206019747
+* **Student 2:** Asaf Shochat | 318736287
+* **Student 3:** Dana Weiss | 208103903
 * **GitHub Repository:** [https://github.com/AsafCodes/PracticeFive](https://github.com/AsafCodes/PracticeFive)
+* **Branch & Solution Commit:** `main` | [`92b2ba6`](https://github.com/AsafCodes/PracticeFive/commit/92b2ba694e2eabc04c2aaf28797f17b876efdbe2) (all TODOs 1-5 implemented)
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
 ## 4-Layer System Architecture
