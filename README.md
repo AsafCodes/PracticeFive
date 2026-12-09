@@ -31,3 +31,18 @@
 - [x] `ParkingServerIntegrationTest` (5/5) - PASSED
 - [x] `ParkingClientServiceTest` (2/2) - PASSED
 - [x] `ParkingBoardControllerTest` (5/5, including AI-generated `test05`) - PASSED
+
+## Verification Screenshots
+| # | Evidence | Screenshot |
+|---|----------|------------|
+| 1 | `OcsfPlusFrameworkTest` (1/1) + `ParkingServerIntegrationTest` (5/5) | [01](docs/screenshots/01_baseline_ocsf_and_server_tests.png) |
+| 2 | `ParkingClientServiceTest` (2/2) - non-blocking async gateway (TODO 1) | [02](docs/screenshots/02_parking_client_service_tests.png) |
+| 3 | `ParkingBoardControllerTest` (5/5, incl. AI-generated `test05`) | [03](docs/screenshots/03_parking_board_controller_tests.png) |
+| 4 | `test03` FAILURE before fixing TODO 3 (THREADING BUG DETECTED) | [04](docs/screenshots/04_test03_failure_before_todo3_fix.png) |
+| 5 | AI Workflow #1 - JavaFX thread-safety review | [05](docs/screenshots/05_ai_workflow1_thread_safety_review.png) |
+| 6 | AI Workflow #2 - generated `test05_serverCrashUpdatesBadgeAndDisablesButtons` | [06](docs/screenshots/06_ai_workflow2_test05_generation.png) |
+| 7 | `parking-board.fxml` in Gluon Scene Builder 25.0.0 (`fx:id="subscribeButton"`, `#onSubscribeClicked`) | [07](docs/screenshots/07_scene_builder_parking_board_fxml.png) |
+| 8a | Live multi-window sync: S-1001 (Light) + S-2002 (Dark) after reserving A-01 | [08a](docs/screenshots/08a_live_multiwindow_sync_after_reservation.png) |
+| 8b | Server console after closing both windows - `total connected: 0` | [08b](docs/screenshots/08b_server_console_clean_disconnect.png) |
+
+![Live multi-window sync](docs/screenshots/08a_live_multiwindow_sync_after_reservation.png)
